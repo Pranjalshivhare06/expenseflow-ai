@@ -1,0 +1,128 @@
+NHWB2MIN
+
+Step 4: Login
+POST /api/auth/login
+
+Copy JWT.
+
+Step 5: Create Group
+POST /api/groups
+
+Headers
+
+Authorization
+
+Bearer YOUR_TOKEN
+
+Body
+
+{
+    "name":"Goa Trip",
+    "description":"December Vacation"
+}
+
+Expected
+
+{
+    "success": true,
+    "message": "Group created successfully",
+    "groupId": 1,
+    "inviteCode": "AB7KQ29P"
+}
+
+Expense Data
+      │
+      ▼
+Calculate Total Paid
+      │
+      ▼
+Calculate Total Owed
+      │
+      ▼
+Calculate Net Balance
+      │
+      ▼
+Debt Simplification Algorithm
+      │
+      ▼
+Return "Who Pays Whom"
+
+
+"Instead of everyone paying everyone, what's the minimum number of transactions required to settle all debts?"
+
+This is called Debt Simplification or Minimum Cash Flow.
+
+
+✅ Phase 1 — Project Setup
+✅ Express.js setup
+✅ SQLite integration
+✅ Folder structure
+✅ Environment variables
+✅ Database helpers (run, get, all)
+✅ Phase 2 — Authentication
+✅ User Registration
+✅ User Login
+✅ Password hashing (bcrypt)
+✅ JWT Authentication
+✅ Protected Routes
+✅ Profile API
+✅ Validation
+✅ Error handling
+✅ Phase 3 — Groups
+✅ Create Group
+✅ Invite Code Generator
+✅ Join Group
+✅ Group Members table
+✅ Membership validation
+✅ Phase 4 — Expenses & Balance Engine
+✅ Create Expense
+✅ Equal Split
+✅ Store Expense Participants
+✅ Expense History API
+✅ Total Paid Calculation
+✅ Total Owed Calculation
+✅ Net Balance Calculation
+✅ Debt Simplification Algorithm
+✅ "Who Pays Whom" endpoint
+
+
+Phase 5: 
+UI Flow
+Login
+      │
+      ▼
+Dashboard
+      │
+      ├───────────────┐
+      ▼               ▼
+Create Group      Join Group
+      │               │
+      └──────┬────────┘
+             ▼
+       Group Details
+             │
+     ┌───────┼─────────┐
+     ▼       ▼         ▼
+Expenses  Add Expense Balances
+
+
+Backend
+Framework: Express.js for API 
+API Architecture: REST (Representational State Transfer)
+Authentication: JWT (JSON Web Token)
+Database: SQLite
+Language: JavaScript (Node.js)
+
+Frontend    
+Purpose	Technology
+UI: React
+Routing: React Router
+HTTP: Axios
+Authentication: JWT
+State: React Context API
+Styling: Tailwind CSS
+Icons: Lucide React
+Notifications: React Hot Toast
+
+What we've completed
+
